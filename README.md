@@ -1,6 +1,10 @@
-# Edgar Castillo
+# Hola. Hand me the data; I'll look for the structure.
 
-Hi! I'm a chemistry student, deeply interested in mathematical chemistry and
+<p align="center">
+  <img src="assets/inversion-dark.svg" alt="Vispectra: data → grammar · Laminar: structure → orbit · Strata: orbit → theorem" width="100%">
+</p>
+
+I'm a chemistry student, deeply interested in mathematical chemistry and
 materials informatics.
 
 Most of what I do is inverse problems: recover the structure behind a set of
