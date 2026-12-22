@@ -1,4 +1,4 @@
-# Hola.
+# Hola! 🌐
 
 Chemistry undergraduate, fascinated by what sits behind the usual theoretical
 physical chemistry: the mathematics and algorithms underneath, long before DFT
