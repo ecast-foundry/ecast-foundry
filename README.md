@@ -1,8 +1,10 @@
-# Hola. I like finding how things fit together.
+# Hola.
 
-I'm a chemistry student and a fan of abstract structures: seeing a system
-and the logic running through it. Most days that means looking for the
-technique that complements another one, or a way to connect two projects.
+Chemistry undergraduate, fascinated by what sits behind the usual theoretical
+physical chemistry: the mathematics and algorithms underneath, long before DFT
+or molecular dynamics come in. Into fitting things together, and finding out
+how they fit. Mostly translating between fields and building tools along the
+way, hoping to grow into research.
 
 What my day-to-day work keeps asking of me:
 
